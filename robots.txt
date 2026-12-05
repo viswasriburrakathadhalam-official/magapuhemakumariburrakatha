@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://magapuhemakumariburrakatha.pages.dev/sitemap.xml
