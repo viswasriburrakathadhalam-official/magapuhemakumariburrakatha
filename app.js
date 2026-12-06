@@ -446,3 +446,67 @@ document.querySelectorAll(".reveal").forEach(el => {
 
 renderAll();
 renderBookingRequests();
+
+
+/* =========================================================
+   SCROLL REVEAL & SLIDE TRANSITION POLISH
+   ========================================================= */
+(function initMesmerizingMotion() {
+  if (typeof window === "undefined") return;
+
+  function setupReveals() {
+    const targets = document.querySelectorAll(
+      "section, .section, .card, .panel, .box, .credential-card, .artist-card, .repertoire-card, .slideshow-card"
+    );
+    if (!targets.length) return;
+
+    targets.forEach((el, idx) => {
+      if (!el.classList.contains("reveal-ready")) {
+        el.classList.add("reveal-ready");
+        el.style.transitionDelay = `${Math.min((idx % 4) * 75, 225)}ms`;
+      }
+    });
+
+    if (!("IntersectionObserver" in window)) {
+      targets.forEach((el) => el.classList.add("is-visible"));
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: "0px 0px -30px 0px" }
+    );
+
+    targets.forEach((el) => observer.observe(el));
+  }
+
+  function pulseSlideImage() {
+    const img = document.getElementById("slide-img");
+    if (!img) return;
+    img.style.opacity = "0.65";
+    requestAnimationFrame(() => {
+      setTimeout(() => {
+        img.style.opacity = "1";
+      }, 90);
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", setupReveals);
+  } else {
+    setupReveals();
+  }
+
+  document.addEventListener("click", (e) => {
+    if (e.target && e.target.closest("#slide-img, .slideshow-controls button, [data-slide]")) {
+      pulseSlideImage();
+    }
+  });
+})();

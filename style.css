@@ -1073,3 +1073,157 @@ li {
     border-radius: 12px !important;
   }
 }
+
+
+/* =========================================================
+   MESMERIZING STAGE & ARCHIVE MOTION SYSTEM
+   ========================================================= */
+@keyframes ambientStageFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes goldBorderPulse {
+  0%, 100% {
+    box-shadow:
+      0 10px 28px rgba(180, 105, 14, 0.14),
+      0 0 0 1px rgba(218, 165, 32, 0.35),
+      0 0 24px rgba(245, 158, 11, 0.14);
+  }
+  50% {
+    box-shadow:
+      0 14px 36px rgba(180, 105, 14, 0.24),
+      0 0 0 2px rgba(245, 158, 11, 0.65),
+      0 0 36px rgba(245, 158, 11, 0.28);
+  }
+}
+
+@keyframes kenBurnsDrift {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.045) translate3d(-0.8%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes floatBadge {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes sheenSweep {
+  0% {
+    left: -120%;
+  }
+  60%, 100% {
+    left: 140%;
+  }
+}
+
+body {
+  background-size: 200% 200%;
+  animation: ambientStageFlow 22s ease infinite;
+}
+
+.reveal-ready {
+  opacity: 0;
+  transform: translateY(24px) scale(0.985);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-ready.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.card, .panel, .box, .credential-card, .artist-card, .repertoire-card {
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease !important;
+}
+
+.card:hover, .panel:hover, .box:hover,
+.credential-card:hover, .artist-card:hover, .repertoire-card:hover {
+  transform: translateY(-5px) scale(1.01) !important;
+  box-shadow: 0 16px 34px rgba(120, 53, 15, 0.14), 0 0 0 1px rgba(217, 119, 6, 0.28) !important;
+}
+
+.slideshow-card {
+  animation: goldBorderPulse 4.5s ease-in-out infinite !important;
+}
+
+#slide-img {
+  animation: kenBurnsDrift 10s ease-in-out infinite !important;
+  transition: opacity 0.55s ease !important;
+  will-change: transform, opacity;
+}
+
+button, .btn, .lang-btn, [role="button"] {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s ease,
+    background-color 0.25s ease !important;
+}
+
+button::after, .btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.32),
+    transparent
+  );
+  transform: skewX(-20deg);
+  animation: sheenSweep 5.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+button:hover, .btn:hover, .lang-btn:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 18px rgba(120, 53, 15, 0.16) !important;
+}
+
+button:active, .btn:active, .lang-btn:active {
+  transform: scale(0.97) !important;
+}
+
+.badge, .tag, .pill, .award-badge {
+  animation: floatBadge 4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .reveal-ready {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
