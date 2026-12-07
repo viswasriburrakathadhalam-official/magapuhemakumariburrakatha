@@ -1773,3 +1773,53 @@ body.spotlight-active .slideshow-card {
     gap: 14px;
   }
 }
+
+
+/* =========================================================
+   RESTORE PHOTO SIZE & PULL STAGE + MATTER UP HIGHER
+   ========================================================= */
+header, .banner, .hero-banner, .site-header {
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+  margin-bottom: 8px !important;
+}
+
+.vs-stage-split {
+  display: block !important;
+  max-width: 1160px !important;
+  margin-top: 6px !important;
+  margin-bottom: 18px !important;
+  padding-top: 0 !important;
+}
+
+.vs-matter-panel {
+  margin-top: 12px !important;
+}
+
+#slide-img,
+.slideshow-img,
+.carousel img {
+  width: 100% !important;
+  height: 520px !important;
+  max-height: 75vh !important;
+}
+
+.main-still-img {
+  width: 100% !important;
+  height: 540px !important;
+  max-height: 76vh !important;
+}
+
+@media (max-width: 768px) {
+  #slide-img,
+  .slideshow-img,
+  .carousel img {
+    height: 320px !important;
+    max-height: 50vh !important;
+  }
+
+  .main-still-img {
+    height: 330px !important;
+    max-height: 50vh !important;
+  }
+}

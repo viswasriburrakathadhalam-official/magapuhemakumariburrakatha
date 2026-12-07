@@ -464,5 +464,77 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const panel = document.getElementById("vs-instant-matter");
+  const slideImg = document.getElementById("slide-img");
+  if (!panel) return;
+
+  let activeLang = "te";
+
+  function detectActiveLang() {
+    const chip = panel.querySelector(".vs-lang-chip.active");
+    if (chip && chip.getAttribute("data-vs-lang")) {
+      return chip.getAttribute("data-vs-lang");
+    }
+    return activeLang;
+  }
+
+  function findMatchingSlide() {
+    if (typeof SLIDESHOW_PHOTOS === "undefined" || !Array.isArray(SLIDESHOW_PHOTOS) || !slideImg) {
+      return null;
+    }
+    const currentSrc = decodeURIComponent(slideImg.getAttribute("src") || "").replace(/\\/g, "/");
+    return (
+      SLIDESHOW_PHOTOS.find((item) => currentSrc.endsWith(item.src) || currentSrc.includes(item.src)) ||
+      SLIDESHOW_PHOTOS[0] ||
+      null
+    );
+  }
+
+  function updateSpotlightText() {
+    const lang = detectActiveLang();
+    const titleEl = document.getElementById("vs-active-slide-title");
+    const descEl = document.getElementById("vs-active-slide-desc");
+    const slide = findMatchingSlide();
+
+    if (slide && titleEl && descEl) {
+      if (lang === "te") {
+        titleEl.textContent = slide.teTitle || slide.title;
+        descEl.textContent = slide.teSub || slide.sub;
+      } else if (lang === "hi") {
+        titleEl.textContent = slide.hiTitle || slide.title;
+        descEl.textContent = slide.hiSub || slide.sub;
+      } else {
+        titleEl.textContent = slide.title;
+        descEl.textContent = slide.sub;
+      }
+    }
+  }
+
+  panel.querySelectorAll(".vs-lang-chip").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeLang = btn.getAttribute("data-vs-lang") || "te";
+      panel.querySelectorAll(".vs-lang-chip").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      panel.querySelectorAll("[data-te]").forEach((el) => {
+        const val = el.getAttribute("data-" + activeLang) || el.getAttribute("data-en");
+        if (val) el.textContent = val;
+      });
+      updateSpotlightText();
+    });
+  });
+
+  if (slideImg) {
+    const obs = new MutationObserver(() => setTimeout(updateSpotlightText, 40));
+    obs.observe(slideImg, { attributes: true, attributeFilter: ["src"] });
+  }
+
+  setInterval(updateSpotlightText, 600);
+  updateSpotlightText();
+});
+</script>
+
 </body>
 </html>
