@@ -1924,3 +1924,20 @@ html, body {
     font-size: 0.88rem;
   }
 }
+
+
+/* =========================================================
+   ONE-CLICK SEPARATED BOOKING BLOCK (NO FORCED SCROLL)
+   ========================================================= */
+html, body {
+  scroll-behavior: auto !important;
+}
+
+#booking.vs-booking-active,
+[class*="booking"].vs-booking-active {
+  border: 2.5px solid #b45309 !important;
+  border-radius: 18px !important;
+  padding: 20px !important;
+  background: linear-gradient(155deg, #fffdf8 0%, #fef3c7 100%) !important;
+  box-shadow: 0 14px 32px rgba(124, 45, 18, 0.16) !important;
+}

@@ -587,5 +587,37 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  function findBookingBlock() {
+    return (
+      document.getElementById("booking") ||
+      document.querySelector("[data-section='booking'], [data-tab='booking'], [id*='book'], [class*='booking-section'], [class*='booking-panel'], form")
+    );
+  }
+
+  function showBookingOneClick(e) {
+    const trigger = e.target.closest("a[href*='book'], button[data-open='booking'], [data-action='booking'], .book-btn, .booking-btn");
+    if (!trigger) return;
+
+    const bookingBlock = findBookingBlock();
+    if (!bookingBlock) return;
+
+    e.preventDefault();
+    if (e.stopImmediatePropagation) e.stopImmediatePropagation();
+
+    if (bookingBlock.hasAttribute("hidden")) {
+      bookingBlock.removeAttribute("hidden");
+    }
+    bookingBlock.classList.remove("hidden", "collapsed", "d-none");
+    bookingBlock.classList.add("vs-booking-active");
+    bookingBlock.style.display = "";
+  }
+
+  document.addEventListener("click", showBookingOneClick, true);
+});
+</script>
+
 </body>
 </html>
