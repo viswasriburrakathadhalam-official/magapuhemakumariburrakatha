@@ -1941,3 +1941,83 @@ html, body {
   background: linear-gradient(155deg, #fffdf8 0%, #fef3c7 100%) !important;
   box-shadow: 0 14px 32px rgba(124, 45, 18, 0.16) !important;
 }
+
+
+/* =========================================================
+   ONE-CLICK AWARDS ICON & CLEAN PANEL
+   ========================================================= */
+.vs-awards-floating-btn {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 9992;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border-radius: 999px;
+  border: 2px solid #fbbf24;
+  background: linear-gradient(135deg, #7c2d12, #b45309);
+  color: #fffbeb;
+  font-weight: 700;
+  font-size: 0.92rem;
+  box-shadow: 0 10px 24px rgba(124, 45, 18, 0.35);
+  cursor: pointer;
+}
+
+.vs-award-glyph {
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.vs-awards-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(15, 7, 3, 0.65);
+}
+
+.vs-awards-drawer[hidden] {
+  display: none !important;
+}
+
+.vs-awards-drawer-inner {
+  max-width: 640px;
+  width: 100%;
+  background: linear-gradient(155deg, #fffdf8 0%, #fef3c7 100%);
+  color: #291509;
+  border: 2.5px solid #b45309;
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.4);
+}
+
+.vs-awards-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid rgba(180, 83, 9, 0.3);
+  color: #7c2d12;
+}
+
+.vs-awards-list {
+  margin: 0 !important;
+  padding-left: 18px !important;
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+.vs-awards-list li {
+  margin-bottom: 8px !important;
+}
+
+.vs-awards-list li:last-child {
+  margin-bottom: 0 !important;
+}

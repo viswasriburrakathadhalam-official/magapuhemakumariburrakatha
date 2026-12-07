@@ -619,5 +619,63 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 
+
+<button type="button" id="vs-awards-icon-btn" class="vs-awards-floating-btn" title="View All Awards">
+  <span class="vs-award-glyph" aria-hidden="true">🏆</span>
+  <span>Awards</span>
+</button>
+
+<div id="vs-awards-panel" class="vs-awards-drawer" hidden aria-label="All Awards and Honors">
+  <div class="vs-awards-drawer-inner">
+    <div class="vs-awards-head">
+      <strong>Awards &amp; Honors — Magapu Hemakumari (Viswasri Burrakadha Dhalam)</strong>
+      <button type="button" id="vs-close-awards-btn">Close</button>
+    </div>
+    <ul class="vs-awards-list">
+      <li><strong>1st Ugadi Puraskaram (13 April 2002):</strong> Presented by AP CM Sri N. Chandrababu Naidu, with AP Speaker Smt. K. Prathibha Bharathi, Rajya Sabha MP &amp; Poet Dr. C. Narayana Reddy, and AP Cultural Minister Sri Talasani Srinivas Yadav on stage.</li>
+      <li><strong>2nd Ugadi Puraskaram (11-04-2013):</strong> 2nd time Ugadi Puraskaram honor (2014 record; AP CM Sri Nallari Kiran Kumar Reddy &amp; AP Speaker Sri Mandali Buddha Prasad).</li>
+      <li><strong>Pragna Award (20-01-2013):</strong> Presented by Padma Bhushan playback singer Smt. P. Susheela &amp; actress Smt. Urvashi Sharada under Sangamam Foundation (Sanjay Kishore) at Indira Priyadarshini Auditorium, Public Gardens, Nampally, Hyderabad; brothers Siva &amp; Bucchi Raju honored with Ghana Sanmanam.</li>
+      <li><strong>International Women's Day Award:</strong> Presented by legendary actress Smt. Jamuna on Women's Day.</li>
+      <li><strong>Institutional Recognition:</strong> Ministry of Culture Empanelled • Song &amp; Drama Division (I&amp;B) • AIR &amp; Doordarshan A-Grade • SCZCC Sl. No. 36 • Palivela, Konaseema (533229).</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const btn = document.getElementById("vs-awards-icon-btn");
+  const panel = document.getElementById("vs-awards-panel");
+  const closeBtn = document.getElementById("vs-close-awards-btn");
+  if (!btn || !panel) return;
+
+  function toggleAwards(openState) {
+    const shouldOpen = typeof openState === "boolean" ? openState : panel.hasAttribute("hidden");
+    if (shouldOpen) {
+      panel.removeAttribute("hidden");
+    } else {
+      panel.setAttribute("hidden", "");
+    }
+  }
+
+  btn.addEventListener("click", function (e) {
+    e.preventDefault();
+    toggleAwards();
+  });
+
+  if (closeBtn) {
+    closeBtn.addEventListener("click", function (e) {
+      e.preventDefault();
+      toggleAwards(false);
+    });
+  }
+
+  panel.addEventListener("click", function (e) {
+    if (e.target === panel) {
+      toggleAwards(false);
+    }
+  });
+});
+</script>
+
 </body>
 </html>
