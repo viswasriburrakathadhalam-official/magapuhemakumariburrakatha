@@ -323,5 +323,18 @@
 })();
 </script>
 
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const slideEl =
+    document.getElementById("slide-img")?.closest("section, .slideshow-card, .slideshow-container, .carousel, [class*='slideshow'], div") ||
+    document.querySelector(".slideshow-card, .slideshow-container, .carousel, [class*='slideshow']");
+  const mainEl = document.querySelector("main") || document.body;
+  if (slideEl && mainEl && mainEl.firstElementChild !== slideEl) {
+    mainEl.prepend(slideEl);
+  }
+});
+</script>
+
 </body>
 </html>
