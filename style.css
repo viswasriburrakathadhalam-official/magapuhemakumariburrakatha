@@ -1823,3 +1823,18 @@ header, .banner, .hero-banner, .site-header {
     max-height: 50vh !important;
   }
 }
+
+
+/* =========================================================
+   NO FORCED SCROLLING & COMPACT IN-PLACE MATTER
+   ========================================================= */
+html, body {
+  scroll-behavior: auto !important;
+}
+
+.vs-matter-panel,
+.vs-matter-body,
+.vs-clean-list {
+  max-height: none !important;
+  overflow: visible !important;
+}

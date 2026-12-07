@@ -419,7 +419,7 @@ if (bookingFormEl) {
  const confirmBox = document.getElementById("booking-confirm");
  if (confirmBox) {
  confirmBox.classList.remove("hidden");
- confirmBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+
  }
  });
 }
@@ -538,7 +538,7 @@ renderBookingRequests();
       document.getElementById("booking") ||
       document.querySelector('[id*="book"], [class*="booking"], form');
     if (target) {
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
+
     }
   }
 
