@@ -2134,3 +2134,26 @@ html, body {
   box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.28) !important;
   transition: box-shadow 0.2s ease, border-color 0.2s ease;
 }
+
+
+/* =========================================================
+   TIDY NON-CLUMSY LAYOUT & CLEAN WIDGET SPACING
+   ========================================================= */
+.vs-awards-floating-btn {
+  right: 16px !important;
+  bottom: 16px !important;
+}
+
+.vs-matter-panel,
+.vs-booking-extras-box,
+.vs-awards-drawer-inner {
+  line-height: 1.55 !important;
+  letter-spacing: normal !important;
+}
+
+.vs-matter-panel p,
+.vs-awards-drawer-inner p,
+.vs-awards-list li,
+.vs-clean-list li {
+  margin-bottom: 6px !important;
+}

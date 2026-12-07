@@ -254,11 +254,11 @@ const SLIDESHOW_PHOTOS = [
   {
     src: "assets/stills/magapu-hema-kumari-ugadi-puraskaram-2004-chandrababu-naidu.jpg",
     title: "1st Ugadi Puraskaram (13 April 2002)",
-    sub: "Presented by AP CM Sri N. Chandrababu Naidu, with AP Speaker Smt. K. Prathibha Bharathi, Rajya Sabha MP & Poet Dr. C. Narayana Reddy, and AP Cultural Minister Sri Talasani Srinivas Yadav on stage",
+    sub: "Presented by AP CM Sri N. Chandrababu Naidu, with AP Speaker K. Prathibha Bharathi, Rajya Sabha MP & Poet Dr. C. Narayana Reddy, and AP Cultural Minister Sri Talasani Srinivas Yadav on stage",
     teTitle: "మొదటి ఉగాది పురస్కారం (13 ఏప్రిల్ 2002)",
-    teSub: "ఆంధ్రప్రదేశ్ ముఖ్యమంత్రి శ్రీ ఎన్. చంద్రబాబు నాయుడు గారి చేతుల మీదుగా ప్రదానం; వేదికపై శాసనసభాపతి శ్రీమతి కె. ప్రతిభా భారతి, రాజ్యసభ సభ్యులు & కవి డాక్టర్ సి. నారాయణ రెడ్డి, సాంస్కృతిక శాఖ మంత్రి శ్రీ తలసాని శ్రీనివాస్ యాదవ్ గార్లు",
+    teSub: "ఆంధ్రప్రదేశ్ ముఖ్యమంత్రి శ్రీ ఎన్. చంద్రబాబు నాయుడు గారి చేతుల మీదుగా ప్రదానం; వేదికపై శాసనసభాపతి కె. ప్రతిభా భారతి, రాజ్యసభ సభ్యులు & కవి డాక్టర్ సి. నారాయణ రెడ్డి, సాంస్కృతిక శాఖ మంత్రి శ్రీ తలసాని శ్రీనివాస్ యాదవ్ గార్లు",
     hiTitle: "प्रथम उगादी पुरस्कार (13 अप्रैल 2002)",
-    hiSub: "आंध्र प्रदेश के मुख्यमंत्री श्री एन. चंद्रबाबू नायडू द्वारा प्रदान; मंच पर विधानसभा अध्यक्ष श्रीमती के. प्रतिभा भारती, राज्यसभा सांसद व कवि डॉ. सी. नारायण रेड्डी तथा सांस्कृतिक मंत्री श्री तलसानी श्रीनिवास यादव"
+    hiSub: "आंध्र प्रदेश मुख्यमंत्री श्री एन. चंद्रबाबू नायडू द्वारा प्रदान; मंच पर विधानसभा अध्यक्ष के. प्रतिभा भारती, राज्यसभा सांसद व कवि डॉ. सी. नारायण रेड्डी तथा सांस्कृतिक मंत्री श्री तलसानी श्रीनिवास यादव"
   },
   {
     src: "assets/stills/2ND UGADHI PURASKARAM .JPG",
@@ -272,64 +272,64 @@ const SLIDESHOW_PHOTOS = [
   {
     src: "assets/stills/PRAGNA AWRAD.JPG",
     title: "Pragna Award (20-01-2013)",
-    sub: "Presented by Padma Bhushan playback singer Smt. P. Susheela & actress Smt. Urvashi Sharada under Sangamam Foundation (Sanjay Kishore) at Indira Priyadarshini Auditorium, Public Gardens, Nampally, Hyderabad; brothers Siva & Bucchi Raju honored with Ghana Sanmanam",
+    sub: "Presented by Padma Bhushan playback singer P. Susheela & actress Urvashi Sharada under Sangamam Foundation (Sanjay Kishore) at Indira Priyadarshini Auditorium, Public Gardens, Nampally, Hyderabad; brothers Siva & Bucchi Raju honored with Ghana Sanmanam",
     teTitle: "ప్రజ్ఞ అవార్డు (20-01-2013)",
-    teSub: "సంగమం ఫౌండేషన్ (సంజయ్ కిషోర్) ఆధ్వర్యంలో నాంపల్లి పబ్లిక్ గార్డెన్స్ ఇందిరా ప్రియదర్శిని ఆడిటోరియం (హైదరాబాద్)లో పద్మభూషణ్ గాయని శ్రీమతి పి. సుశీల మరియు నటి శ్రీమతి ఊర్వశి శారద గార్ల చేతుల మీదుగా ప్రదానం; సోదరులు శివ, బుచ్చి రాజు గార్లకు ఘన సన్మానం",
+    teSub: "సంగమం ఫౌండేషన్ (సంజయ్ కిషోర్) ఆధ్వర్యంలో నాంపల్లి పబ్లిక్ గార్డెన్స్ ఇందిరా ప్రియదర్శిని ఆడిటోరియం (హైదరాబాద్)లో పద్మభూషణ్ గాయని పి. సుశీల మరియు నటి ఊర్వశి శారద గార్ల చేతుల మీదుగా ప్రదానం; సోదరులు శివ, బుచ్చి రాజు గార్లకు ఘన సన్మానం",
     hiTitle: "प्रज्ञा अवॉर्ड (20-01-2013)",
-    hiSub: "संगमम फाउंडेशन (संजय किशोर) के तत्वावधान में इंदिरा प्रियदर्शिनी ऑडिटोरियम, पब्लिक गार्डन्स, नामपल्ली, हैदराबाद में पद्मभूषण गायिका श्रीमती पी. सुशीला व अभिनेत्री श्रीमती उर्वशी शारदा द्वारा प्रदान; भाइयों शिव व बुच्चि राजू को घन सम्मान"
+    hiSub: "संगमम फाउंडेशन (संजय किशोर) के तत्वावधान में इंदिरा प्रियदर्शिनी ऑडिटोरियम, पब्लिक गार्डन्स, नामपल्ली, हैदराबाद में पद्मभूषण गायिका पी. सुशीला व अभिनेत्री उर्वशी शारदा द्वारा प्रदान; भाइयों शिव व बुच्चि राजू को घन सम्मान"
   },
   {
     src: "assets/stills/IMG_2812.JPG",
     title: "International Women's Day Award",
-    sub: "Legendary actress Smt. Jamuna presenting International Women Award to Smt. Magapu Hemakumari on Women's Day",
+    sub: "Legendary actress Jamuna presenting International Women Award to Magapu Hemakumari on Women's Day",
     teTitle: "అంతర్జాతీయ మహిళా దినోత్సవ అవార్డు",
-    teSub: "మహిళా దినోత్సవం సందర్భంగా ప్రముఖ నటి శ్రీమతి జమున గారి చేతుల మీదుగా శ్రీమతి మాగాపు హేమకుమారి గారికి అంతర్జాతీయ మహిళా పురస్కారం",
+    teSub: "మహిళా దినోత్సవం సందర్భంగా ప్రముఖ నటి జమున గారి చేతుల మీదుగా మాగాపు హేమకుమారి గారికి అంతర్జాతీయ మహిళా పురస్కారం",
     hiTitle: "अंतरराष्ट्रीय महिला दिवस सम्मान",
-    hiSub: "महिला दिवस पर प्रसिद्ध अभिनेत्री श्रीमती जमुना द्वारा श्रीमती मागापु हेमाकुमारी को अंतरराष्ट्रीय महिला पुरस्कार प्रदान"
+    hiSub: "महिला दिवस पर प्रसिद्ध अभिनेत्री जमुना द्वारा मागापु हेमाकुमारी को अंतरराष्ट्रीय महिला पुरस्कार प्रदान"
   },
   {
     src: "assets/stills/TEAM  MAIN.JPG",
     title: "Viswasri Burrakadha Dhalam — Ensemble",
-    sub: "Smt. Magapu Hemakumari at centre with her brothers Sri Magapu Siva Srinivasu (Hasyam) & Sri Magapu Bucchi Raju (Vachanam)",
+    sub: "Magapu Hemakumari at centre with her brothers Sri Magapu Siva Srinivasu (Hasyam) & Sri Magapu Bucchi Raju (Vachanam)",
     teTitle: "విశ్వశ్రీ బుర్రకథ దళం — ప్రధాన బృందం",
-    teSub: "మధ్యలో శ్రీమతి మాగాపు హేమకుమారి గారు; సహ కళాకారులు సోదరులు శ్రీ మాగాపు శివ శ్రీనివాసు (హాస్యం) & శ్రీ మాగాపు బుచ్చి రాజు (వచనం)",
+    teSub: "మధ్యలో మాగాపు హేమకుమారి గారు; సహ కళాకారులు సోదరులు శ్రీ మాగాపు శివ శ్రీనివాసు (హాస్యం) & శ్రీ మాగాపు బుచ్చి రాజు (వచనం)",
     hiTitle: "विश्वश्री बुर्‍रकथा दलम — मुख्य दल",
-    hiSub: "मध्य में श्रीमती मागापु हेमाकुमारी; साथ में भाई श्री मागापु शिव श्रीनिवासु (हास्य) व श्री मागापु बुच्चि राजू (वचन)"
+    hiSub: "मध्य में मागापु हेमाकुमारी; साथ में भाई श्री मागापु शिव श्रीनिवासु (हास्य) व श्री मागापु बुच्चि राजू (वचन)"
   },
   {
     src: "assets/stills/TEAM MAIN 2 .JPG",
     title: "Viswasri Burrakadha Dhalam — Group Photo",
-    sub: "Group photo of Smt. Magapu Hemakumari & Party",
+    sub: "Group photo of Magapu Hemakumari & Party",
     teTitle: "విశ్వశ్రీ బుర్రకథ దళం — సమూహ చిత్రం",
-    teSub: "శ్రీమతి మాగాపు హేమకుమారి & బృందం సమూహ ఛాయాచిత్రం",
+    teSub: "మాగాపు హేమకుమారి & బృందం సమూహ ఛాయాచిత్రం",
     hiTitle: "विश्वश्री बुर्‍रकथा दलम — समूह चित्र",
-    hiSub: "श्रीमती मागापु हेमाकुमारी एवं दल का समूह चित्र"
+    hiSub: "मागापु हेमाकुमारी एवं दल का समूह चित्र"
   },
   {
     src: "assets/stills/TEAM MAIN 3 .JPG",
     title: "Viswasri Burrakadha Dhalam — Performance Photo",
-    sub: "Performance photo of Smt. Magapu Hemakumari & Party",
+    sub: "Performance photo of Magapu Hemakumari & Party",
     teTitle: "విశ్వశ్రీ బుర్రకథ దళం — ప్రదర్శన చిత్రం",
-    teSub: "శ్రీమతి మాగాపు హేమకుమారి & బృందం బుర్రకథ ప్రదర్శన చిత్రం",
+    teSub: "మాగాపు హేమకుమారి & బృందం బుర్రకథ ప్రదర్శన చిత్రం",
     hiTitle: "विश्वश्री बुर्‍रकथा दलम — प्रस्तुति चित्र",
-    hiSub: "श्रीमती मागापु हेमाकुमारी एवं दल की प्रस्तुति का चित्र"
+    hiSub: "मागापु हेमाकुमारी एवं दल की प्रस्तुति का चित्र"
   },
   {
     src: "assets/stills/main still.jpeg",
     title: "Ravindra Bharathi Performance, Hyderabad",
-    sub: "Smt. Magapu Hemakumari performing live at Ravindra Bharathi, Hyderabad",
+    sub: "Magapu Hemakumari performing live at Ravindra Bharathi, Hyderabad",
     teTitle: "రవీంద్ర భారతి ప్రదర్శన, హైదరాబాద్",
-    teSub: "హైదరాబాద్ రవీంద్ర భారతి వేదికపై శ్రీమతి మాగాపు హేమకుమారి గారి ప్రత్యక్ష బుర్రకథ ప్రదర్శన",
+    teSub: "హైదరాబాద్ రవీంద్ర భారతి వేదికపై మాగాపు హేమకుమారి గారి ప్రత్యక్ష బుర్రకథ ప్రదర్శన",
     hiTitle: "रवींद्र भारती प्रस्तुति, हैदराबाद",
-    hiSub: "हैदराबाद के रवींद्र भारती मंच पर श्रीमती मागापु हेमाकुमारी की लाइव प्रस्तुति"
+    hiSub: "हैदराबाद के रवींद्र भारती मंच पर मागापु हेमाकुमारी की लाइव प्रस्तुति"
   },
   {
     src: "assets/stills/BANNER.png",
     title: "Viswasri Burrakadha Dhalam — Banner",
-    sub: "Smt. Magapu Hemakumari & Party • Palivela, Konaseema (533229)",
+    sub: "Magapu Hemakumari & Party • Palivela, Konaseema (533229) • viswasriburrakathadhalam@gmail.com",
     teTitle: "విశ్వశ్రీ బుర్రకథ దళం — అధికారిక బ్యానర్",
-    teSub: "శ్రీమతి మాగాపు హేమకుమారి & బృందం • పలివెల, కోనసీమ (533229)",
+    teSub: "మాగాపు హేమకుమారి & బృందం • పలివెల, కోనసీమ (533229) • viswasriburrakathadhalam@gmail.com",
     hiTitle: "विश्वश्री बुर्‍रकथा दलम — आधिकारिक बैनर",
-    hiSub: "श्रीमती मागापु हेमाकुमारी एवं दल • पलि वेला, कोनसीमा (533229)"
+    hiSub: "मागापु हेमाकुमारी एवं दल • पलि वेला, कोनसीमा (533229) • viswasriburrakathadhalam@gmail.com"
   }
 ];
