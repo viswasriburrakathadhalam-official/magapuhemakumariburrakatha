@@ -677,5 +677,125 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const bookingHost =
+    document.getElementById("booking") ||
+    document.querySelector("[data-section='booking'], [data-tab='booking'], [id*='book'], [class*='booking-section'], [class*='booking-panel'], form");
+  if (!bookingHost) return;
+
+  if (!document.getElementById("vs-booking-extras")) {
+    const extras = document.createElement("div");
+    extras.id = "vs-booking-extras";
+    extras.className = "vs-booking-extras-box";
+    extras.innerHTML = `
+      <div class="vs-quick-row">
+        <span class="vs-quick-label">Quick Duration:</span>
+        <button type="button" class="vs-chip-btn" data-duration="20 Minutes">20 Mins</button>
+        <button type="button" class="vs-chip-btn" data-duration="45 Minutes">45 Mins</button>
+        <button type="button" class="vs-chip-btn" data-duration="1 Hour">1 Hour</button>
+        <button type="button" class="vs-chip-btn" data-duration="2.5 Hours">2.5 Hours</button>
+      </div>
+      <div class="vs-quick-row">
+        <span class="vs-quick-label">Classical Repertoire:</span>
+        <button type="button" class="vs-chip-btn" data-story="Bobbili Yuddham">Bobbili Yuddham</button>
+        <button type="button" class="vs-chip-btn" data-story="Uttara Kalyanam">Uttara Kalyanam</button>
+        <button type="button" class="vs-chip-btn" data-story="Alluri Seetharamaraju">Alluri Seetharamaraju</button>
+      </div>
+      <div class="vs-live-summary" id="vs-booking-live-summary">
+        <strong>Booking Preview:</strong> Viswasri Burrakadha Dhalam (Magapu Hemakumari, Sri Magapu Siva Srinivasu, Sri Magapu Bucchi Raju) • Palivela (533229) • viswasriburrakathadhalam@gmail.com
+      </div>
+      <div class="vs-summary-actions">
+        <button type="button" id="vs-copy-booking-btn" class="vs-chip-btn active">Copy Booking Summary</button>
+        <a id="vs-mailto-booking-btn" class="vs-mailto-link" href="mailto:viswasriburrakathadhalam@gmail.com?subject=Burrakadha%20Program%20Booking%20Inquiry%20-%20Viswasri%20Burrakadha%20Dhalam">Email viswasriburrakathadhalam@gmail.com</a>
+      </div>
+    `;
+    bookingHost.prepend(extras);
+  }
+
+  const summaryEl = document.getElementById("vs-booking-live-summary");
+  const mailLink = document.getElementById("vs-mailto-booking-btn");
+  const copyBtn = document.getElementById("vs-copy-booking-btn");
+
+  let selectedDuration = "";
+  let selectedStory = "";
+
+  function collectFormSummary() {
+    const inputs = Array.from(bookingHost.querySelectorAll("input, select, textarea")).filter(
+      (el) => el.type !== "hidden" && el.type !== "submit" && el.type !== "button"
+    );
+    const parts = ["Viswasri Burrakadha Dhalam (Lead: Magapu Hemakumari | Co-Artists: Sri Magapu Siva Srinivasu, Sri Magapu Bucchi Raju | Base: Palivela, Konaseema 533229)"];
+
+    if (selectedDuration) parts.push("Duration: " + selectedDuration);
+    if (selectedStory) parts.push("Story/Theme: " + selectedStory);
+
+    inputs.forEach((el) => {
+      const val = (el.value || "").trim();
+      if (!val) return;
+      const label = (el.getAttribute("placeholder") || el.getAttribute("name") || el.id || "Field").replace(/[_-]+/g, " ");
+      parts.push(label + ": " + val);
+    });
+
+    parts.push("Official Contact: viswasriburrakathadhalam@gmail.com");
+    return parts.join(" | ");
+  }
+
+  function refreshSummary() {
+    const text = collectFormSummary();
+    if (summaryEl) {
+      summaryEl.innerHTML = "<strong>Booking Preview:</strong> " + text;
+    }
+    if (mailLink) {
+      const bodyEnc = encodeURIComponent(text.split(" | ").join("
+"));
+      const subjEnc = encodeURIComponent("Burrakadha Booking Inquiry - Viswasri Burrakadha Dhalam");
+      mailLink.setAttribute("href", `mailto:viswasriburrakathadhalam@gmail.com?subject=${subjEnc}&body=${bodyEnc}`);
+    }
+  }
+
+  bookingHost.addEventListener("click", function (e) {
+    const durBtn = e.target.closest("[data-duration]");
+    if (durBtn) {
+      selectedDuration = durBtn.getAttribute("data-duration") || "";
+      bookingHost.querySelectorAll("[data-duration]").forEach((b) => b.classList.remove("active"));
+      durBtn.classList.add("active");
+      const durField = bookingHost.querySelector("select[id*='dur' i], select[name*='dur' i], input[id*='dur' i], input[name*='dur' i]");
+      if (durField) durField.value = selectedDuration;
+      refreshSummary();
+      return;
+    }
+
+    const storyBtn = e.target.closest("[data-story]");
+    if (storyBtn) {
+      selectedStory = storyBtn.getAttribute("data-story") || "";
+      bookingHost.querySelectorAll("[data-story]").forEach((b) => b.classList.remove("active"));
+      storyBtn.classList.add("active");
+      const storyField = bookingHost.querySelector("input[id*='story' i], input[name*='story' i], input[id*='prog' i], input[name*='prog' i], textarea");
+      if (storyField && !storyField.value.trim()) {
+        storyField.value = selectedStory;
+      }
+      refreshSummary();
+    }
+  });
+
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      const text = collectFormSummary();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(() => {});
+      }
+      const prev = copyBtn.textContent;
+      copyBtn.textContent = "Copied!";
+      setTimeout(() => { copyBtn.textContent = prev; }, 1600);
+    });
+  }
+
+  bookingHost.addEventListener("input", refreshSummary);
+  bookingHost.addEventListener("change", refreshSummary);
+  refreshSummary();
+});
+</script>
+
 </body>
 </html>
