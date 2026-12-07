@@ -12,7 +12,7 @@ const PORTAL_DATA = {
  ui: {
  te: {
  siteTitle: "మాగాపు హేమకుమారి – విశ్వశ్రీ బుర్రకథ దళం",
- subtitle: "<strong>45+ ఏళ్ల కళా ప్రస్థానం</strong> • <strong>10,000+ ప్రదర్శనలు</strong> • <strong>ఆకాశవాణి (AIR) &amp; దూరదర్శన్ (TV) 'A' గ్రేడ్ &amp; సాంస్కృతిక మంత్రిత్వ శాఖ కేడర్</strong>",
+ subtitle: "<strong>45+ ఏళ్ల కళా ప్రస్థానం</strong> • <strong>10,000+ ప్రదర్శనలు</strong> • <strong>ఆకాశవాణి (AIR) &amp; దూరదర్శన్ (TV) 'A' గ్రేడ్ &amp; సాంస్కృతిక మంత్రిత్వ శాఖ ఎంప్యానెల్డ్</strong>",
  baseLoc: "<strong>చిరునామా: మాగాపు హేమకుమారి, పలివెల, కొత్తపేట మండలం, డా. బి.ఆర్. అంబేద్కర్ కోనసీమ జిల్లా, ఆంధ్రప్రదేశ్ – 533229</strong>",
  bookTopBtn: "కార్యక్రమ బుకింగ్ (Book Program)",
  navArtists: "కళాకారులు",
@@ -50,7 +50,7 @@ const PORTAL_DATA = {
  },
  en: {
  siteTitle: "Magapu Hemakumari – Viswasri Burrakadha Dhalam",
- subtitle: "<strong>45+ Years of Heritage</strong> • <strong>10,000+ Performances</strong> • <strong>AIR &amp; Doordarshan (TV) A-Grade &amp; Ministry of Culture Cadre</strong>",
+ subtitle: "<strong>45+ Years of Heritage</strong> • <strong>10,000+ Performances</strong> • <strong>AIR &amp; Doordarshan (TV) A-Grade &amp; Ministry of Culture Empanelled Artist</strong>",
  baseLoc: "<strong>Address: Magapu Hemakumari, Palivela, Kothapeta Mandal, Dr. B.R. Ambedkar Konaseema District, Andhra Pradesh – 533229</strong>",
  bookTopBtn: "Book Program",
  navArtists: "Ensemble",
@@ -73,22 +73,22 @@ const PORTAL_DATA = {
  {
  te: "<strong>కేడర్:</strong> భారత ప్రభుత్వ సాంస్కృతిక మంత్రిత్వ శాఖ ఎంపానెల్డ్ మాస్టర్ ఆర్టిస్ట్",
  hi: "<strong>कैडर:</strong> भारत सरकार के संस्कृति मंत्रालय द्वारा सूचीबद्ध मास्टर आर्टिस्ट",
- en: "<strong>Cadre:</strong> Empanelled Master Artist — Ministry of Culture, Govt. of India"
+ en: "<strong>Empanelled Artist:</strong> Empanelled Master Artist — Ministry of Culture, Govt. of India"
  },
  {
  te: "<strong>కేడర్:</strong> ఆకాశవాణి (AIR) &amp; దూరదర్శన్ (TV) 'A' గ్రేడ్ కళాకారిణి",
  hi: "<strong>कैडर:</strong> आकाशवाणी (AIR) एवं दूरदर्शन (TV) 'A' श्रेणी कलाकार",
- en: "<strong>Cadre:</strong> A-Grade AIR &amp; Doordarshan (TV) Artist"
+ en: "<strong>Empanelled Artist:</strong> A-Grade AIR &amp; Doordarshan (TV) Artist"
  },
  {
  te: "<strong>కేడర్:</strong> సమాచార &amp; ప్రసార మంత్రిత్వ శాఖ (Song &amp; Drama Division) నమోదిత దళం",
  hi: "<strong>कैडर:</strong> सूचना एवं प्रसारण मंत्रालय (Song &amp; Drama Division) पंजीकृत दल",
- en: "<strong>Cadre:</strong> Registered Troupe — Song &amp; Drama Division, Ministry of I&amp;B"
+ en: "<strong>Empanelled Artist:</strong> Registered Troupe — Song &amp; Drama Division, Ministry of I&amp;B"
  },
  {
  te: "<strong>కేడర్:</strong> SCZCC మాస్టర్ రోస్టర్ సీరియల్ నం. 36",
  hi: "<strong>कैडर:</strong> SCZCC मास्टर रोस्टर क्रम संख्या 36",
- en: "<strong>Cadre:</strong> SCZCC Master Roster — Serial No. 36"
+ en: "<strong>Empanelled Artist:</strong> SCZCC Master Roster — Serial No. 36"
  },
  {
  te: "<strong>సత్కారాలు:</strong> 2004 ఆంధ్రప్రదేశ్ ఉగాది పురస్కారం &amp; ప్రజ్ఞ అవార్డు గ్రహీత",
@@ -240,7 +240,7 @@ function buildProgramEmailHref(targetEmail, programDetails) {
  var body = encodeURIComponent(
  "Namaskaram,\n\n" +
  "We would like to submit a Burrakatha performance proposal by Viswasri Burrakadha Dhalam, " +
- "led by Magapu Hemakumari (Cadre: Empanelled Master Artist, Ministry of Culture, Govt. of India; " +
+ "led by Magapu Hemakumari (Empanelled Artist: Empanelled Master Artist, Ministry of Culture, Govt. of India; " +
  "A-Grade AIR & Doordarshan/TV Artist; Song & Drama Division, Ministry of Information & Broadcasting; " +
  "SCZCC Serial No. 36; AP Ugadi Puraskaram 2004).\n" +
  "Address: Magapu Hemakumari, Palivela, Kothapeta Mandal, Dr. B.R. Ambedkar Konaseema District, Andhra Pradesh - 533229.\n\n" +
@@ -251,14 +251,14 @@ function buildProgramEmailHref(targetEmail, programDetails) {
 }
 
 const SLIDESHOW_PHOTOS = [
-  "assets/stills/2ND UGADHI PURASKARAM .JPG",
-  "assets/stills/BANNER.png",
-  "assets/stills/IMG_2810.JPG",
-  "assets/stills/IMG_2812.JPG",
-  "assets/stills/magapu-hema-kumari-ugadi-puraskaram-2004-chandrababu-naidu.jpg",
-  "assets/stills/main still.jpeg",
-  "assets/stills/PRAGNA AWRAD.JPG",
-  "assets/stills/TEAM  MAIN.JPG",
-  "assets/stills/TEAM MAIN 2 .JPG",
-  "assets/stills/TEAM MAIN 3 .JPG"
+  { src: "assets/stills/2ND UGADHI PURASKARAM .JPG", title: "2ND UGADHI PURASKARAM", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
+  { src: "assets/stills/BANNER.png", title: "BANNER", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
+  { src: "assets/stills/IMG_2810.JPG", title: "IMG 2810", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
+  { src: "assets/stills/IMG_2812.JPG", title: "IMG 2812", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
+  { src: "assets/stills/magapu-hema-kumari-ugadi-puraskaram-2004-chandrababu-naidu.jpg", title: "magapu hema kumari ugadi puraskaram 2004 chandrababu naidu", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
+  { src: "assets/stills/main still.jpeg", title: "main still", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
+  { src: "assets/stills/PRAGNA AWRAD.JPG", title: "PRAGNA AWRAD", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
+  { src: "assets/stills/TEAM  MAIN.JPG", title: "TEAM  MAIN", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
+  { src: "assets/stills/TEAM MAIN 2 .JPG", title: "TEAM MAIN 2", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
+  { src: "assets/stills/TEAM MAIN 3 .JPG", title: "TEAM MAIN 3", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" }
 ];

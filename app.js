@@ -577,3 +577,52 @@ renderBookingRequests();
     }
   });
 })();
+
+
+/* =========================================================
+   FLOATING GOLDEN STAGE PARTICLES & INTERACTIVE TILT
+   ========================================================= */
+(function initStageMagic() {
+  if (typeof window === "undefined") return;
+
+  function createParticles() {
+    if (document.getElementById("vs-stage-particles")) return;
+    const layer = document.createElement("div");
+    layer.id = "vs-stage-particles";
+    layer.setAttribute("aria-hidden", "true");
+    for (let i = 0; i < 18; i++) {
+      const dot = document.createElement("span");
+      dot.className = "vs-ember";
+      dot.style.left = `${(i * 5.7) % 100}%`;
+      dot.style.animationDelay = `${(i * 0.65) % 8}s`;
+      dot.style.animationDuration = `${8 + (i % 6) * 2}s`;
+      const size = 4 + (i % 4) * 2;
+      dot.style.width = `${size}px`;
+      dot.style.height = `${size}px`;
+      layer.appendChild(dot);
+    }
+    document.body.appendChild(layer);
+  }
+
+  function fixSlideSrcEncoding() {
+    const img = document.getElementById("slide-img");
+    if (!img) return;
+    const obs = new MutationObserver(() => {
+      const raw = img.getAttribute("src") || "";
+      if (raw && raw.includes(" ") && !raw.includes("%20")) {
+        img.setAttribute("src", encodeURI(raw));
+      }
+    });
+    obs.observe(img, { attributes: true, attributeFilter: ["src"] });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", () => {
+      createParticles();
+      fixSlideSrcEncoding();
+    });
+  } else {
+    createParticles();
+    fixSlideSrcEncoding();
+  }
+})();
