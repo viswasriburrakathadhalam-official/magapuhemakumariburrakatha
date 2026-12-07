@@ -336,5 +336,133 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 
+
+<div id="vs-instant-matter" class="vs-matter-panel reveal-ready" aria-label="Quick Details Without Scrolling">
+  <div class="vs-lang-bar" role="group" aria-label="Language">
+    <button type="button" class="vs-lang-chip active" data-vs-lang="te">తెలుగు</button>
+    <button type="button" class="vs-lang-chip" data-vs-lang="hi">हिन्दी</button>
+    <button type="button" class="vs-lang-chip" data-vs-lang="en">English</button>
+  </div>
+
+  <div class="vs-matter-tabs" role="tablist">
+    <button type="button" class="vs-tab-btn active" data-vs-tab="slide" id="vs-tab-slide">
+      <span data-te="ప్రస్తుత చిత్ర వివరాలు" data-hi="वर्तमान दृश्य विवरण" data-en="Current Photo">ప్రస్తుత చిత్ర వివరాలు</span>
+    </button>
+    <button type="button" class="vs-tab-btn" data-vs-tab="troupe" id="vs-tab-troupe">
+      <span data-te="బృందం &amp; గౌరవాలు" data-hi="दल एवं सम्मान" data-en="Troupe &amp; Honors">బృందం &amp; గౌరవాలు</span>
+    </button>
+    <button type="button" class="vs-tab-btn" data-vs-tab="book" id="vs-tab-book">
+      <span data-te="బుకింగ్ &amp; వివరాలు" data-hi="बुकिंग एवं संपर्क" data-en="Booking &amp; Info">బుకింగ్ &amp; వివరాలు</span>
+    </button>
+  </div>
+
+  <div class="vs-matter-body" id="vs-tab-panel-slide">
+    <div class="vs-badge-row" id="vs-active-slide-title"
+      data-te="విశ్వశ్రీ బుర్రకథ దళం — మాగాపు హేమకుమారి"
+      data-hi="विश्वश्री बुर्‍रकथा दलम — मागापु हेमाकुमारी"
+      data-en="Viswasri Burrakadha Dhalam — Smt. Magapu Hemakumari">
+      విశ్వశ్రీ బుర్రకథ దళం — మాగాపు హేమకుమారి
+    </div>
+    <p class="vs-matter-copy" id="vs-active-slide-desc"
+      data-te="రవీంద్ర భారతి (హైదరాబాద్) ప్రదర్శన, 2002/2004 ఉగాది పురస్కారాలు, ప్రజ్ఞ అవార్డు, జమున గారి మహిళా దినోత్సవ సత్కారం మరియు బృంద చిత్రాల వివరాలు పై స్లైడ్‌షోలో వరుసగా కనిపిస్తాయి."
+      data-hi="रवींद्र भारती (हैदराबाद) प्रस्तुति, उगादी पुरस्कार, प्रज्ञा सम्मान, जमुना जी द्वारा महिला दिवस सम्मान और दल के चित्र स्लाइड शो में क्रमशः दिखते हैं।"
+      data-en="View Ravindra Bharathi Hyderabad performance, Ugadi Puraskarams, Pragna Award, Women's Day honor by Jamuna, and troupe stills directly in the slideshow.">
+      రవీంద్ర భారతి (హైదరాబాద్) ప్రదర్శన, 2002/2004 ఉగాది పురస్కారాలు, ప్రజ్ఞ అవార్డు, జమున గారి మహిళా దినోత్సవ సత్కారం మరియు బృంద చిత్రాల వివరాలు పై స్లైడ్‌షోలో వరుసగా కనిపిస్తాయి.
+    </p>
+  </div>
+
+  <div class="vs-matter-body" id="vs-tab-panel-troupe" hidden>
+    <ul class="vs-clean-list">
+      <li><strong data-te="ప్రధాన కథకురాలు:" data-hi="मुख्य कथाकार:" data-en="Lead Narrator:">ప్రధాన కథకురాలు:</strong> <span data-te="శ్రీమతి మాగాపు హేమకుమారి (పలివెల, కోనసీమ – 533229)" data-hi="श्रीमती मागापु हेमाकुमारी (पलि वेला, कोनसीमा – 533229)" data-en="Smt. Magapu Hemakumari (Palivela, Konaseema – 533229)">శ్రీమతి మాగాపు హేమకుమారి (పలివెల, కోనసీమ – 533229)</span></li>
+      <li><strong data-te="సహ కళాకారులు:" data-hi="सह कलाकार:" data-en="Co-Artists:">సహ కళాకారులు:</strong> <span data-te="శ్రీ మాగాపు శివ శ్రీనివాసు (హాస్యం), శ్రీ మాగాపు బుచ్చి రాజు (వచనం)" data-hi="श्री मागापु शिव श्रीनिवासु (हास्य), श्री मागापु बुच्चि राजू (वचन)" data-en="Sri Magapu Siva Srinivasu (Hasyam), Sri Magapu Bucchi Raju (Vachanam)">శ్రీ మాగాపు శివ శ్రీనివాసు (హాస్యం), శ్రీ మాగాపు బుచ్చి రాజు (వచనం)</span></li>
+      <li><strong data-te="హోదాలు &amp; అవార్డులు:" data-hi="मान्यता एवं सम्मान:" data-en="Credentials &amp; Awards:">హోదాలు &amp; అవార్డులు:</strong> <span data-te="సాంస్కృతిక మంత్రిత్వ శాఖ ఎంప్యానెల్డ్, సాంగ్ &amp; డ్రామా డివిజన్, AIR &amp; దూరదర్శన్ A-గ్రేడ్, SCZCC క్ర.సం. 36, ఉగాది పురస్కారం, ప్రజ్ఞ అవార్డు" data-hi="संस्कृति मंत्रालय पैनल, गीत एवं नाटक प्रभाग, AIR व दूरदर्शन ए-ग्रेड, SCZCC क्र.सं. 36, उगादी पुरस्कार, प्रज्ञा अवॉर्ड" data-en="Ministry of Culture Empanelled, Song &amp; Drama Division (I&amp;B), AIR &amp; Doordarshan A-Grade, SCZCC Sl. No. 36, Ugadi Puraskaram &amp; Pragna Award">సాంస్కృతిక మంత్రిత్వ శాఖ ఎంప్యానెల్డ్, సాంగ్ &amp; డ్రామా డివిజన్, AIR &amp; దూరదర్శన్ A-గ్రేడ్, SCZCC క్ర.సం. 36, ఉగాది పురస్కారం, ప్రజ్ఞ అవార్డు</span></li>
+    </ul>
+  </div>
+
+  <div class="vs-matter-body" id="vs-tab-panel-book" hidden>
+    <ul class="vs-clean-list">
+      <li><strong data-te="కార్యక్రమ వ్యవధి:" data-hi="कार्यक्रम अवधि:" data-en="Program Duration:">కార్యక్రమ వ్యవధి:</strong> <span data-te="20 నిమిషాల నుండి 2.5 గంటల వరకు (బొబ్బిలి యుద్ధం, ఉత్తర కల్యాణం, అల్లూరి సీతారామరాజు మొదలైనవి)" data-hi="20 मिनट से 2.5 घंटे तक (बोब्बिलि युद्धम, उत्तर कल्याणम, अल्लूरी सीतारामराजू आदि)" data-en="20 minutes to 2.5 hours (Bobbili Yuddham, Uttara Kalyanam, Alluri Seetharamaraju &amp; more)">20 నిమిషాల నుండి 2.5 గంటల వరకు (బొబ్బిలి యుద్ధం, ఉత్తర కల్యాణం, అల్లూరి సీతారామరాజు మొదలైనవి)</span></li>
+      <li><strong data-te="ఇమెయిల్:" data-hi="ईमेल:" data-en="Email:">ఇమెయిల్:</strong> viswasriburrakathadhalam@gmail.com</li>
+    </ul>
+  </div>
+</div>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const panel = document.getElementById("vs-instant-matter");
+  if (!panel) return;
+
+  // Place right next to or immediately after the slideshow so users see matter without scrolling
+  const slideBox =
+    document.getElementById("slide-img")?.closest(".slideshow-card, .slideshow-container, .carousel, [class*='slideshow'], section") ||
+    document.querySelector("main > *");
+
+  if (slideBox && slideBox.parentNode) {
+    const stageRow = document.createElement("div");
+    stageRow.className = "vs-stage-split";
+    slideBox.parentNode.insertBefore(stageRow, slideBox);
+    stageRow.appendChild(slideBox);
+    stageRow.appendChild(panel);
+  }
+
+  let currentLang = "te";
+
+  function setLanguage(lang) {
+    currentLang = lang;
+    panel.querySelectorAll(".vs-lang-chip").forEach((btn) => {
+      btn.classList.toggle("active", btn.getAttribute("data-vs-lang") === lang);
+    });
+    panel.querySelectorAll("[data-te]").forEach((el) => {
+      const val = el.getAttribute("data-" + lang) || el.getAttribute("data-en");
+      if (val) el.textContent = val;
+    });
+    syncSlideCaptionFromDom();
+  }
+
+  function syncSlideCaptionFromDom() {
+    const titleEl = document.getElementById("vs-active-slide-title");
+    const descEl = document.getElementById("vs-active-slide-desc");
+    if (!titleEl || !descEl) return;
+
+    const slideCard = document.getElementById("slide-img")?.closest(".slideshow-card, .slideshow-container, [class*='slideshow']") || document.body;
+    const rawText = (slideCard.innerText || "").trim();
+    if (!rawText) return;
+
+    const lines = rawText.split("\n").map((s) => s.trim()).filter((s) => s.length > 2 && !/^(← Prev|Pause|Play|Next →)$/i.test(s));
+    if (lines.length >= 2) {
+      titleEl.textContent = lines[lines.length - 2];
+      descEl.textContent = lines[lines.length - 1];
+    }
+  }
+
+  panel.querySelectorAll(".vs-lang-chip").forEach((btn) => {
+    btn.addEventListener("click", () => setLanguage(btn.getAttribute("data-vs-lang")));
+  });
+
+  panel.querySelectorAll(".vs-tab-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const targetTab = btn.getAttribute("data-vs-tab");
+      panel.querySelectorAll(".vs-tab-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      ["slide", "troupe", "book"].forEach((key) => {
+        const box = document.getElementById("vs-tab-panel-" + key);
+        if (box) {
+          if (key === targetTab) box.removeAttribute("hidden");
+          else box.setAttribute("hidden", "");
+        }
+      });
+    });
+  });
+
+  const slideImg = document.getElementById("slide-img");
+  if (slideImg) {
+    const obs = new MutationObserver(() => setTimeout(syncSlideCaptionFromDom, 80));
+    obs.observe(slideImg, { attributes: true, attributeFilter: ["src"] });
+  }
+  setTimeout(syncSlideCaptionFromDom, 250);
+});
+</script>
+
 </body>
 </html>

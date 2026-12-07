@@ -1647,3 +1647,129 @@ body.spotlight-active .slideshow-card {
   border-radius: 16px !important;
   animation: photoBorderSpin 5s ease-in-out infinite, cornerOrnamentGlow 3.6s ease-in-out infinite !important;
 }
+
+
+/* =========================================================
+   NO-SCROLL SIDE-BY-SIDE SPOTLIGHT & ATTRACTIVE MATTER CARD
+   ========================================================= */
+.vs-stage-split {
+  max-width: 1240px;
+  margin: 16px auto 24px auto !important;
+  padding: 0 12px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.9fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.vs-stage-split > * {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  max-width: 100% !important;
+}
+
+.vs-matter-panel {
+  background: linear-gradient(160deg, #fffdf7 0%, #fef3c7 55%, #fde68a 100%);
+  border: 2px solid #b45309;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 14px 30px rgba(124, 45, 18, 0.18);
+  color: #291509;
+}
+
+.vs-lang-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.vs-lang-chip {
+  flex: 1 1 auto;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1.5px solid #b45309;
+  background: #ffffff;
+  color: #7c2d12;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.vs-lang-chip.active {
+  background: linear-gradient(135deg, #991b1b, #b45309);
+  color: #fffbeb;
+  border-color: #7c2d12;
+}
+
+.vs-matter-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.vs-tab-btn {
+  padding: 8px 6px;
+  border-radius: 10px;
+  border: 1px solid rgba(180, 83, 9, 0.35);
+  background: rgba(255, 255, 255, 0.78);
+  color: #451a03;
+  font-weight: 600;
+  font-size: 0.82rem;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.vs-tab-btn.active {
+  background: #7c2d12;
+  color: #fef3c7;
+  border-color: #7c2d12;
+}
+
+.vs-matter-body {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(217, 119, 6, 0.35);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.vs-badge-row {
+  display: inline-block;
+  background: #7c2d12;
+  color: #fef3c7;
+  padding: 5px 11px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  margin-bottom: 10px;
+}
+
+.vs-matter-copy {
+  margin: 0 !important;
+  font-size: 0.96rem;
+  line-height: 1.6;
+  color: #291509;
+}
+
+.vs-clean-list {
+  margin: 0 !important;
+  padding-left: 16px !important;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.vs-clean-list li {
+  margin-bottom: 8px !important;
+}
+
+.vs-clean-list li:last-child {
+  margin-bottom: 0 !important;
+}
+
+@media (max-width: 960px) {
+  .vs-stage-split {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
