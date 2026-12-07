@@ -251,14 +251,49 @@ function buildProgramEmailHref(targetEmail, programDetails) {
 }
 
 const SLIDESHOW_PHOTOS = [
-  { src: "assets/stills/2ND UGADHI PURASKARAM .JPG", title: "2ND UGADHI PURASKARAM", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
-  { src: "assets/stills/BANNER.png", title: "BANNER", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
-  { src: "assets/stills/IMG_2810.JPG", title: "IMG 2810", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
-  { src: "assets/stills/IMG_2812.JPG", title: "IMG 2812", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
-  { src: "assets/stills/magapu-hema-kumari-ugadi-puraskaram-2004-chandrababu-naidu.jpg", title: "magapu hema kumari ugadi puraskaram 2004 chandrababu naidu", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
-  { src: "assets/stills/main still.jpeg", title: "main still", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
-  { src: "assets/stills/PRAGNA AWRAD.JPG", title: "PRAGNA AWRAD", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
-  { src: "assets/stills/TEAM  MAIN.JPG", title: "TEAM  MAIN", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
-  { src: "assets/stills/TEAM MAIN 2 .JPG", title: "TEAM MAIN 2", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" },
-  { src: "assets/stills/TEAM MAIN 3 .JPG", title: "TEAM MAIN 3", sub: "Viswasri Burrakadha Dhalam • Smt. Magapu Hemakumari" }
+  {
+    src: "assets/stills/magapu-hema-kumari-ugadi-puraskaram-2004-chandrababu-naidu.jpg",
+    title: "1st Ugadi Puraskaram (13 April 2002)",
+    sub: "Presented by AP CM Sri N. Chandrababu Naidu, with AP Speaker Smt. K. Prathibha Bharathi, Rajya Sabha MP & Poet Dr. C. Narayana Reddy, and AP Cultural Minister Sri Talasani Srinivas Yadav on stage"
+  },
+  {
+    src: "assets/stills/2ND UGADHI PURASKARAM .JPG",
+    title: "2nd Ugadi Puraskaram (11-04-2013)",
+    sub: "2nd time Ugadi Puraskaram honor (2014 record; AP CM Sri Nallari Kiran Kumar Reddy & AP Speaker Sri Mandali Buddha Prasad)"
+  },
+  {
+    src: "assets/stills/PRAGNA AWRAD.JPG",
+    title: "Pragna Award (20-01-2013)",
+    sub: "Presented by Padma Bhushan playback singer Smt. P. Susheela & actress Smt. Urvashi Sharada under Sangamam Foundation (Sanjay Kishore) at Indira Priyadarshini Auditorium, Public Gardens, Nampally, Hyderabad; brothers Siva & Bucchi Raju honored with Ghana Sanmanam"
+  },
+  {
+    src: "assets/stills/IMG_2812.JPG",
+    title: "International Women's Day Award",
+    sub: "Legendary actress Smt. Jamuna presenting International Women Award to Smt. Magapu Hemakumari on Women's Day"
+  },
+  {
+    src: "assets/stills/TEAM  MAIN.JPG",
+    title: "Viswasri Burrakadha Dhalam — Ensemble",
+    sub: "Smt. Magapu Hemakumari at centre with her brothers Sri Magapu Siva Srinivasu (Hasyam) & Sri Magapu Bucchi Raju (Vachanam)"
+  },
+  {
+    src: "assets/stills/TEAM MAIN 2 .JPG",
+    title: "Viswasri Burrakadha Dhalam — Group Photo",
+    sub: "Group photo of Smt. Magapu Hemakumari & Party"
+  },
+  {
+    src: "assets/stills/TEAM MAIN 3 .JPG",
+    title: "Viswasri Burrakadha Dhalam — Performance Photo",
+    sub: "Performance photo of Smt. Magapu Hemakumari & Party"
+  },
+  {
+    src: "assets/stills/main still.jpeg",
+    title: "Ravindra Bharathi Performance, Hyderabad",
+    sub: "Smt. Magapu Hemakumari performing live at Ravindra Bharathi, Hyderabad"
+  },
+  {
+    src: "assets/stills/BANNER.png",
+    title: "Viswasri Burrakadha Dhalam — Banner",
+    sub: "Smt. Magapu Hemakumari & Party • Palivela, Konaseema (533229)"
+  }
 ];
