@@ -536,5 +536,56 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const slideImg = document.getElementById("slide-img");
+  if (!slideImg) return;
+
+  const card = slideImg.closest(".slideshow-card, .slideshow-container, [class*='slideshow']") || slideImg.parentElement;
+  if (!card) return;
+
+  if (!document.getElementById("vs-slide-counter")) {
+    const header = card.querySelector(".slideshow-header") || card.firstElementChild;
+    const badge = document.createElement("span");
+    badge.id = "vs-slide-counter";
+    badge.className = "vs-slide-counter-pill";
+    badge.textContent = "1 / 9";
+    if (header) {
+      header.appendChild(badge);
+    } else {
+      card.prepend(badge);
+    }
+  }
+
+  function refreshCounterAndStyle() {
+    const badge = document.getElementById("vs-slide-counter");
+    if (badge && typeof SLIDESHOW_PHOTOS !== "undefined" && Array.isArray(SLIDESHOW_PHOTOS) && SLIDESHOW_PHOTOS.length) {
+      const curSrc = decodeURIComponent(slideImg.getAttribute("src") || "").replace(/\\/g, "/");
+      const foundIdx = SLIDESHOW_PHOTOS.findIndex((s) => curSrc.endsWith(s.src) || curSrc.includes(s.src));
+      const idxNum = foundIdx >= 0 ? foundIdx + 1 : 1;
+      badge.textContent = `${idxNum} / ${SLIDESHOW_PHOTOS.length}`;
+    }
+
+    const activeTitle = document.getElementById("vs-active-slide-title");
+    const activeDesc = document.getElementById("vs-active-slide-desc");
+    if (activeTitle && !activeTitle.classList.contains("vs-grand-caption-title")) {
+      activeTitle.classList.add("vs-grand-caption-title");
+    }
+    if (activeDesc && !activeDesc.classList.contains("vs-grand-caption-sub")) {
+      activeDesc.classList.add("vs-grand-caption-sub");
+      if (activeDesc.parentElement && !activeDesc.parentElement.classList.contains("vs-grand-caption-box")) {
+        activeDesc.parentElement.classList.add("vs-grand-caption-box");
+      }
+    }
+  }
+
+  const obs = new MutationObserver(() => setTimeout(refreshCounterAndStyle, 30));
+  obs.observe(slideImg, { attributes: true, attributeFilter: ["src"] });
+  setInterval(refreshCounterAndStyle, 500);
+  refreshCounterAndStyle();
+});
+</script>
+
 </body>
 </html>
